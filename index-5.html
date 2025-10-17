@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="container mx-auto mt-10 border-b-[1px] border-gray-400/50 pb-2">
+      <h1 class="text-3xl font-bold">✍️ TODO Applications</h1>
+      <p>Manage your daily tasks</p>
+    </div>
+
+    <section
+      class="h-auto w-full container mx-auto border border-gray-400/20 mt-5 p-5"
+    >
+      <div
+        class="flex items-center gap-x-5 justify-center border-b border-gray-400/50 pb-5"
+      >
+        <input
+          id="input-del"
+          class="h-[40px] w-[100px] rounded-lg border border-blue-400 px-3"
+          placeholder="ex: 1, 2"
+        />
+        <button
+          id="button-del"
+          class="h-[40px] w-fit px-3 bg-green-500 text-white hover:bg-blue-500/80 cursor-pointer rounded-lg"
+        >
+          Delete Task
+        </button>
+        <div class="mt-5" id="lists-del"></div>
+
+        <input
+          id="input"
+          class="h-[40px] w-[200px] rounded-lg border border-blue-400 px-3"
+          placeholder="ex: play football"
+        />
+        <button
+          id="button"
+          class="h-[40px] w-fit px-3 bg-blue-500 text-white hover:bg-blue-500/80 cursor-pointer rounded-lg"
+        >
+          Add Task
+        </button>
+      </div>
+
+      <div class="mt-5" id="lists"></div>
+    </section>
+
+    <script src="./todo-5.js"></script>
+  </body>
+</html>
